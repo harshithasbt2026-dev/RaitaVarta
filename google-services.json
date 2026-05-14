@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504570679203",
+    "project_id": "raitavarta",
+    "storage_bucket": "raitavarta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504570679203:android:63660d70a400c3b1d4d416",
+        "android_client_info": {
+          "package_name": "com.example.raitavarta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh5kyqskMAV3OIvC_eICPDPE2_Wf7kDgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5FFF3">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌾 Rice / ಅಕ್ಕಿ ಬೆಳೆ"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Tip 1 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="💧 ನೀರಾವರಿ"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#388E3C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="ಅಕ್ಕಿ ಬೆಳೆಗೆ ನಿಯಮಿತವಾಗಿ ನೀರು ನೀಡುವುದು ಉತ್ತಮ ಬೆಳವಣಿಗೆಗೆ ಸಹಾಯಕ."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Tip 2 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="🌱 ಉತ್ತಮ ಬೀಜ"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#388E3C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಬೀಜ ಬಳಸಿದರೆ ಹೆಚ್ಚು ಉತ್ಪಾದನೆ ಪಡೆಯಬಹುದು."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Tip 3 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="☀️ ಸೂರ್ಯಪ್ರಕಾಶ"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#388E3C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="ಅಕ್ಕಿ ಬೆಳೆಗೆ ಸಾಕಷ್ಟು ಸೂರ್ಯಪ್ರಕಾಶ ಸಿಗುವುದು ಅಗತ್ಯ."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Tip 4 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="🌿 ಗೊಬ್ಬರ"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#388E3C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಜೈವಿಕ ಗೊಬ್ಬರ ಬಳಸಿದರೆ ಬೆಳೆ ಆರೋಗ್ಯಕರವಾಗಿರುತ್ತದೆ."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Tip 5 -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:text="🐛 ಕೀಟ ನಿಯಂತ್ರಣ"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#388E3C"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="ಬೆಳೆಗೆ ಹಾನಿ ಮಾಡುವ ಕೀಟಗಳನ್ನು ಬೇಗ ಗುರುತಿಸಿ ನಿಯಂತ್ರಿಸಬೇಕು."
+                android:textSize="16sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

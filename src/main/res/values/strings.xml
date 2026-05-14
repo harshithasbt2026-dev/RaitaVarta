@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Raitha Varta</string>
+    <string name="app_title">Raitha Varta\nರೈತ ವಾರ್ತೆ</string>
+    <string name="login_title">Login / ಲಾಗಿನ್</string>
+    <string name="phone_hint">Phone Number / ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="get_otp">Get OTP / ಒಟಿಪಿ ಪಡೆಯಿರಿ</string>
+    <string name="enter_otp">Enter OTP / ಒಟಿಪಿ ನಮೂದಿಸಿ</string>
+    <string name="login_button">Login / ಲಾಗಿನ್</string>
+    <string name="welcome_message">Welcome to Raitha Varta\nರೈತ ವಾರ್ತೆಗೆ ಸುಸ್ವಾಗತ</string>
+</resources>
